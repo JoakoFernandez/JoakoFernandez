@@ -2,7 +2,7 @@
 
 Computer Science student from Paraguay. I like building things end to end: offline-first apps, backend services, machine-learning pipelines, and small ML models that run on microcontrollers.
 
-🎮 **[Play my portfolio →](https://joakofernandez.github.io)** A retro platformer where every block is one of my projects.
+🎮 **[Play my portfolio →](https://joakofernandez.github.io)** A retro platformer where every block is one of my projects. Prefer a plain page? Here's the [classic view](https://joakofernandez.github.io/#classic).
 
 ### Tech I work with
 
